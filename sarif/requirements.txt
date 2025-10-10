@@ -8,7 +8,7 @@ docker==3.7.0
 docker-pycreds==0.4.0
 idna==2.5
 PyYAML==5.4
-requests==2.22.0
+requests==2.32.4
 requests2==2.16.0
 six==1.12.0
 urllib3==2.5.0
